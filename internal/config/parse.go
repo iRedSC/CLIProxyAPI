@@ -180,6 +180,7 @@ func (cfg *Config) sanitizeStartupConfig() {
 	cfg.SanitizeClaudeKeys()
 	cfg.SanitizeAntigravity()
 	cfg.SanitizeDevin()
+	cfg.SanitizeGoogleUltra()
 	cfg.SanitizeOpenAICompatibility()
 	cfg.OAuthExcludedModels = NormalizeOAuthExcludedModels(cfg.OAuthExcludedModels)
 	cfg.SanitizeOAuthModelAlias()
