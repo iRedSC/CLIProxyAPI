@@ -118,6 +118,10 @@ PackyCodeは当ソフトウェアのユーザーに特別割引を提供して�
 <td width="180"><a href="https://modelgo.ai/?utm_source=cliproxyapi&utm_medium=sponsorship&utm_content=readme&campaign_id=cliproxyapi&ad_group_id=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/modelgo-white.svg"><img src="./assets/modelgo-black.svg" alt="ModelGo" width="150"></picture></a></td>
 <td><a href="https://modelgo.ai/?utm_source=cliproxyapi&utm_medium=sponsorship&utm_content=readme&campaign_id=cliproxyapi&ad_group_id=readme">ModelGo</a> は、1 つの API キーで Claude、GPT、Gemini、DeepSeek などの人気モデルから、画像・音声・動画に対応した最新のマルチモーダルモデルまで利用できる AI モデル統合プラットフォームです。OpenAI と Anthropic の両 API に対応し、Claude Code、Codex、Cursor などのツールとシームレスに連携できます。サービス稼働率は 99.99% で、技術サポートは 24 時間 365 日対応です。ダッシュボードでは API 呼び出しごとの料金を確認し、予算や利用額の上限を管理できます。🎁 登録すると DeepSeek V4.1 Flash の最新版（1214）を半額で利用でき、初回チャージで最大 25 米ドルのボーナスも受け取れます。</td>
 </tr>
+<tr>
+<td width="180"><a href="https://xiu.ai/ja?utm_source=cliproxyapi&utm_medium=paid_collab&utm_campaign=oss_cliproxyapi_202612&utm_content=readme_ja"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/xiuai-logo-on-dark.svg"><img src="./assets/xiuai-logo-on-light.svg" alt="XiuAI" width="150"></picture></a></td>
+<td><a href="https://xiu.ai/ja?utm_source=cliproxyapi&utm_medium=paid_collab&utm_campaign=oss_cliproxyapi_202612&utm_content=readme_ja">XiuAI</a> は、開発者やチーム向けのマルチモデル API プラットフォームです。ひとつのキーで Claude、GPT、Gemini、DeepSeek などの主要モデルへネイティブ API から接続でき、XiuAI が自社で運用する無検閲オープンソースモデルも利用できます。多くの主力モデルを提供元の公開参考価格より安く、プラットフォーム手数料なしの従量課金で提供します。無料の XIU デスクトップアプリで Claude Code と Codex をワンクリック設定でき、チームでのプロジェクト別予算・利用量管理や、企業の自社ネットワーク内への接続基盤の構築にも対応しています。</td>
+</tr>
 </tbody>
 </table>
 

@@ -123,6 +123,10 @@ PackyCode provides special discounts for our software users: register using <a h
 <td width="180"><a href="https://modelgo.ai/?utm_source=cliproxyapi&utm_medium=sponsorship&utm_content=readme&campaign_id=cliproxyapi&ad_group_id=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/modelgo-white.svg"><img src="./assets/modelgo-black.svg" alt="ModelGo" width="150"></picture></a></td>
 <td><a href="https://modelgo.ai/?utm_source=cliproxyapi&utm_medium=sponsorship&utm_content=readme&campaign_id=cliproxyapi&ad_group_id=readme">ModelGo</a> brings popular AI models like Claude, GPT, Gemini, and DeepSeek together with the latest multimodal models for images, speech, and video, all accessible with one API key. It supports both the OpenAI and Anthropic APIs and works seamlessly with Claude Code, Codex, Cursor, and other tools. ModelGo offers 99.99% uptime and 24/7 technical support. Use the dashboard to review the cost of each API call, manage budgets, and set spending limits. 🎁 Sign up for 50% off the latest release of DeepSeek V4.1 Flash (1214) and earn up to $25 in bonus credits on your first top-up.</td>
 </tr>
+<tr>
+<td width="180"><a href="https://xiu.ai/?utm_source=cliproxyapi&utm_medium=paid_collab&utm_campaign=oss_cliproxyapi_202612&utm_content=readme_en"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/xiuai-logo-on-dark.svg"><img src="./assets/xiuai-logo-on-light.svg" alt="XiuAI" width="150"></picture></a></td>
+<td><a href="https://xiu.ai/?utm_source=cliproxyapi&utm_medium=paid_collab&utm_campaign=oss_cliproxyapi_202612&utm_content=readme_en">XiuAI</a> gives developers one API key for native access to Claude, GPT, Gemini, and DeepSeek, as well as uncensored open-source models hosted by XiuAI. You pay for what you use, with no platform fees. Many flagship models cost less than providers’ published rates. The free XIU desktop app sets up Claude Code and Codex in one click. Teams can track usage and set budgets by project. Enterprises can run the gateway on their own network.</td>
+</tr>
 </tbody>
 </table>
 

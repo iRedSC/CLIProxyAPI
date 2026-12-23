@@ -124,7 +124,7 @@ type ClaudeConfig struct {
 	// catalog. Default false keeps the translation that predates tool_search support.
 	ToolSearch bool `yaml:"tool-search" json:"tool-search"`
 	// ServerSideFallback opts cloaked Claude requests into Anthropic server-side
-	// refusal fallback injection (claude-opus-5-5 -> claude-opus-4-8 and
+	// refusal fallback injection (claude-opus-5-5/5-6 -> claude-opus-4-8 and
 	// claude-fable-5-1 -> claude-opus-5) when the request body does not already
 	// specify fallbacks. Default false leaves cross-model fallbacks omitted unless
 	// explicitly configured by the caller or payload rules.
@@ -854,6 +854,23 @@ type QuotaExceeded struct {
 	AntigravityCredits bool `yaml:"antigravity-credits" json:"antigravity-credits"`
 }
 
+// NormalizeRoutingStrategy normalizes a configured routing strategy alias into
+// its canonical name and reports whether the value is supported.
+func NormalizeRoutingStrategy(strategy string) (string, bool) {
+	switch strings.ToLower(strings.TrimSpace(strategy)) {
+	case "", "round-robin", "roundrobin", "rr":
+		return "round-robin", true
+	case "weighted-round-robin", "weightedroundrobin", "wrr":
+		return "weighted-round-robin", true
+	case "fill-first", "fillfirst", "ff":
+		return "fill-first", true
+	case "quota-aware", "quotaaware", "qa":
+		return "quota-aware", true
+	default:
+		return "", false
+	}
+}
+
 // RoutingConfig configures how credentials are selected for requests.
 type RoutingConfig struct {
 	// Strategy selects the credential selection strategy.
@@ -1083,6 +1100,9 @@ type ClaudeKey struct {
 	// APIKey is the authentication key for accessing Claude API services.
 	APIKey string `yaml:"api-key" json:"api-key"`
 
+	// AccountID is an optional logical account identifier propagated to usage records, request events, and host.auth metadata.
+	AccountID string `yaml:"account-id,omitempty" json:"account-id,omitempty"`
+
 	// Priority controls selection preference when multiple credentials match.
 	// Higher values are preferred; defaults to 0.
 	Priority int `yaml:"priority,omitempty" json:"priority,omitempty"`
@@ -1207,6 +1227,9 @@ func (m ClaudeModel) GetThinking() *registry.ThinkingSupport { return m.Thinking
 type CodexKey struct {
 	// APIKey is the authentication key for accessing Codex API services.
 	APIKey string `yaml:"api-key" json:"api-key"`
+
+	// AccountID is an optional logical account identifier propagated to usage records, request events, and host.auth metadata.
+	AccountID string `yaml:"account-id,omitempty" json:"account-id,omitempty"`
 
 	// Priority controls selection preference when multiple credentials match.
 	// Higher values are preferred; defaults to 0.
@@ -1339,6 +1362,9 @@ type GeminiKey struct {
 	// APIKey is the authentication key for accessing Gemini API services.
 	APIKey string `yaml:"api-key" json:"api-key"`
 
+	// AccountID is an optional logical account identifier propagated to usage records, request events, and host.auth metadata.
+	AccountID string `yaml:"account-id,omitempty" json:"account-id,omitempty"`
+
 	// Priority controls selection preference when multiple credentials match.
 	// Higher values are preferred; defaults to 0.
 	Priority int `yaml:"priority,omitempty" json:"priority,omitempty"`
@@ -1437,6 +1463,9 @@ type OpenAICompatibility struct {
 	// Name is the identifier for this OpenAI compatibility configuration.
 	Name string `yaml:"name" json:"name"`
 
+	// AccountID is an optional default logical account identifier propagated to usage records, request events, and host.auth metadata.
+	AccountID string `yaml:"account-id,omitempty" json:"account-id,omitempty"`
+
 	// Priority controls selection preference when multiple providers or credentials match.
 	// Higher values are preferred; defaults to 0.
 	Priority int `yaml:"priority,omitempty" json:"priority,omitempty"`
@@ -1487,6 +1516,9 @@ func (c OpenAICompatibility) CompatibilityIdentity() (string, string, bool) {
 type OpenAICompatibilityAPIKey struct {
 	// APIKey is the authentication key for accessing the external API services.
 	APIKey string `yaml:"api-key" json:"api-key"`
+
+	// AccountID optionally overrides the provider-level logical account identifier for this key.
+	AccountID string `yaml:"account-id,omitempty" json:"account-id,omitempty"`
 
 	// Weight controls proportional selection under weighted-round-robin.
 	// An omitted value defaults to 1; non-positive values exclude this credential; maximum 1,000,000.
